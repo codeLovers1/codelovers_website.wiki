@@ -1,4 +1,4 @@
-# Code Lovers
+# CodeLovers
 
 # Who we are?
 
